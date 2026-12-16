@@ -55,7 +55,7 @@ const githubData = {
   ],
 };
 app.get("/", (req, res) => {
-  res.send("Hello World");
+  res.send("<h1>Hello World<h1>");
 });
 app.get("/youtube", (req, res) => {
   res.send("Youtube");
