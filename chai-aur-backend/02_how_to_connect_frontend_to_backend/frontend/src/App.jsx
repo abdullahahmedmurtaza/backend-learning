@@ -6,7 +6,7 @@ function App() {
   const [jokes, setJokes] = useState([]);
 
   async function getJokes(){
-    const response = await axios.get('http://localhost:4000/jokes');
+    const response = await axios.get('/api/jokes');
     console.log(response.data)
   }
   return (
