@@ -1,0 +1,11 @@
+{
+  "name": "node-and-express",
+  "version": "1.0.0",
+  "description": "Node and express course from FreeCodeCamp",
+  "main": "01-intro.js",
+  "scripts": {
+    "start": "node 01-intro.js"
+  },
+  "author": "Abdullah Ahmed Murtaza",
+  "license": "ISC"
+}
