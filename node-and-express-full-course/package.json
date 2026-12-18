@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Node and express course from FreeCodeCamp",
   "main": "01-intro.js",
-  "type":"module",
+  "type": "module",
   "scripts": {
     "start": "node 01-intro.js"
   },
@@ -12,5 +12,8 @@
   "dependencies": {
     "bootstrap": "^5.3.9",
     "lodash": "^4.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }

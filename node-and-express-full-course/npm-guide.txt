@@ -21,6 +21,7 @@ npm init -y → Initialize a project with default settings.
 npm install → Install all dependencies listed in package.json.
 npm install <packageName> → Install a package locally.
 npm install -g <packageName> → Install a package globally.
+npm install <packageName> --save-dev (or -D) → Install a package as a dev dependency.
 npm uninstall <packageName> → Uninstall a package.
 npm update → Update installed dependencies.
 npm run <scriptName> → Run a script defined in package.json.
