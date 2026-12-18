@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
   res.send("<h1>Server Home Page...</h1>");
 });
 
-app.get("/jokes", (req, res) => {
+app.get("/api/jokes", (req, res) => {
   // Route to get a list of 5 jokes
   const jokes = [
     {
