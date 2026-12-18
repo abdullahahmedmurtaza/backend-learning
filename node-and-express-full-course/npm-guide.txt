@@ -1,0 +1,62 @@
+NPM (NODE PACKAGE MANAGER)
+
+npm is a global command-line tool that comes with Node.js.
+Check npm version: npm --version
+Check Node.js version: node --version
+
+INSTALLING DEPENDENCIES
+
+Local Dependency:
+Used only in a particular project.
+Command: npm i <packageName>
+Global Dependency:
+Can be used in any project.
+Command: npm install -g <packageName>
+On Mac, if permissions require it: sudo npm install -g <packageName>
+
+COMMON NPM COMMANDS
+
+npm init → Initialize a new Node.js project.
+npm init -y → Initialize a project with default settings.
+npm install → Install all dependencies listed in package.json.
+npm install <packageName> → Install a package locally.
+npm install -g <packageName> → Install a package globally.
+npm uninstall <packageName> → Uninstall a package.
+npm update → Update installed dependencies.
+npm run <scriptName> → Run a script defined in package.json.
+npm start → Run the start script, if defined.
+npm run dev → Run the development script, if defined.
+npm list → List locally installed packages.
+npm list -g --depth=0 → List globally installed packages.
+
+IMPORTANT NPM CONCEPTS
+
+There is no strict quality control in npm. Anyone can publish packages, so check weekly downloads, maintenance, documentation, and reviews before installing a package.
+npm allows us to share our code and use code that other people have uploaded.
+Example: Instead of building a slider from scratch, we can use a slider package built by someone else.
+package.json stores project information, dependencies, and scripts.
+node_modules is the folder where locally installed packages are stored.
+package-lock.json keeps a record of the exact dependency versions installed in the project.
+
+IMPORTANT TIPS
+
+Prefer local dependencies for most projects because they are specific to that project.
+Use global dependencies mainly for command-line tools that you want to access from anywhere.
+Use npm install to install all project dependencies when setting up an existing project.
+
+
+NPX (Node Package Execute)
+
+npx comes with npm and is used to execute Node.js packages without installing them globally.
+
+It allows us to run a package directly when we need it.
+
+Example: npx create-react-app my-app → Creates a React application without requiring a global installation of create-react-app.
+
+Difference:
+
+npm → Used to install and manage packages.
+
+npx → Used to execute packages.
+
+In simple words: npm installs packages; npx runs packages.
