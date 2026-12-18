@@ -4,9 +4,15 @@ const app = express();
 
 const PORT = process.env.PORT || 3000;
 
-app.get("/", (req, res) => {
-  res.send("<h1>Server Home Page...</h1>");
-});
+// Middleware to serve static files of React build (Bad Practice but  saves server costs and CI/CD pipelines) --> because frontend changes are not propagated.
+
+// Remove the home route before serving.
+app.use(express.static('dist'));
+
+// app.get("/", (req, res) => {
+//   res.send("<h1>Server Home Page...</h1>");
+// });
+
 
 app.get("/api/jokes", (req, res) => {
   // Route to get a list of 5 jokes
