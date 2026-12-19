@@ -9,7 +9,7 @@ readFile("./content/first.txt", "utf-8", (err, data) => {
 
 // Promises Example --> Mostly async await is used but promises are still needed.
 
-const getText = (path) => {
+export const getText = (path) => {
   return new Promise((resolve, reject) => {
     readFile(path, "utf-8", (err, data) => {
       if (err) reject(err);
