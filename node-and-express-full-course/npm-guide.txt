@@ -52,6 +52,8 @@ npx comes with npm and is used to execute Node.js packages without installing th
 
 It allows us to run a package directly when we need it.
 
+Commonly used to execute cli tools.
+
 Example: npx create-react-app my-app → Creates a React application without requiring a global installation of create-react-app.
 
 Difference:
@@ -61,3 +63,9 @@ npm → Used to install and manage packages.
 npx → Used to execute packages.
 
 In simple words: npm installs packages; npx runs packages.
+
+VERSION (HOW TO READ THEM)
+
+1st --> Breaking (major changes)
+2nd --> Non-breaking (minor changes)
+3rd --> Bug-Fixes (patches)

@@ -5,7 +5,8 @@
   "main": "01-intro.js",
   "type": "module",
   "scripts": {
-    "start": "node 01-intro.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "author": "Abdullah Ahmed Murtaza",
   "license": "ISC",
