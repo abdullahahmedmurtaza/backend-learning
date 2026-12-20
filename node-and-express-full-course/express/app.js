@@ -25,10 +25,15 @@ server.listen(5000, () => {
 
 // Routing on another server.
 
+
+// Loading all files
+import { readFileSync } from "fs";
+const homePage = readFileSync('./index.html');
+
 const server2 = http.createServer((req,res)=>{
     const url = req.url;
     if(url==='/')
-        res.end('Home');
+        res.end(homePage);
     if(url==='/about')
         res.end('About');
     if(url==='/contact')
