@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 3000;
 app.get("/api/v1/query", (req, res) => {
   let sortedProducts = [...products];
   const { search, limit } = req.query;
-  //   Use 'if' only for the logic and never send the response in it, because you cannot send 2 responses to the same request.
+  //   Use 'if' only for the logic and never send the response in it, because you cannot send 2 responses to the same request. --> or use return to send the response if needed in certain cases.
   if (search) {
     sortedProducts = sortedProducts.filter((product) =>
       product.name.startsWith(search),
@@ -22,7 +22,11 @@ app.get("/api/v1/query", (req, res) => {
   if (sortedProducts.length === 0)
     // res.status(200).send("Product not found");
     res.status(200).json({ success: true, data: [] }); //Much more common and better instead of just a message.
-  res.status(200).send(sortedProducts);
+
+
+    // Good practice --> use return at the end anyways.
+     
+  return res.status(200).send(sortedProducts);
 });
 
 app.all("*", (req, res) => {
