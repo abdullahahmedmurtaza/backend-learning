@@ -1,6 +1,6 @@
-import express from "express";
 import connectDB from "./db/db.js";
 import dotenv from "dotenv";
+import app from "./app.js";
 
 dotenv.config({
   path: "../.env",
@@ -23,8 +23,6 @@ dotenv.config({
 //     throw error;
 //   }
 // })();
-
-const app = express();
 connectDB()
   .then(() => {
     app.listen(process.env.PORT || 8000, () => {
@@ -33,5 +31,5 @@ connectDB()
   })
   .catch((error) => {
     console.log("Error : ", error);
-    throw new error;
+    throw error;
   });
