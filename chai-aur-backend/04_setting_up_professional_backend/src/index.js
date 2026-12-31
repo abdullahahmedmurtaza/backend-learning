@@ -25,6 +25,11 @@ dotenv.config({
 // })();
 connectDB()
   .then(() => {
+    app.on('error',(error)=>{
+      console.log('Error : ', error);
+      throw error;
+      // process.exit(1);
+    });
     app.listen(process.env.PORT || 8000, () => {
       console.log(`Server listening on port ${process.env.PORT}`);
     });
